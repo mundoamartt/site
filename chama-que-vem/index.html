@@ -1,24 +1,25 @@
 <!DOCTYPE html>
-<html lang="pt-BR" class="pv"><head>
+<html lang="pt-BR"><head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Chama Que Vem | Presencial 12.12 — Lumiar, Serra Carioca | Amartt</title>
-<meta name="description" content="Um dia para intencionar seu novo ano. 12 de dezembro, das 9h às 17h, no EcoSítio Arco-íris em Lumiar — Nova Friburgo/RJ. Yoga, meditação, dinâmicas criativas e o seu Mapa de Metas 2027.">
+<title>Kit Chama Que Vem 2027 | Aula gravada + papelaria do ritual | Amartt</title>
+<meta name="description" content="Kit Chama Que Vem 2027: aula gravada com toda a condução para fazer suas metas do ano + a papelaria do nosso ritual (calendário, pôsteres, planner, caderninho e carta de tarot). R$147 com frete incluso para todo o Brasil.">
 <script>
   document.documentElement.className += ' js';
-  /* ===== MODO PRÉ-VENDA =====
-     Encerra automaticamente à meia-noite do dia 16/11 (BRT = UTC-3).
-     ?valor-normal mostra a página já sem a pré-venda (pra conferir antes). */
-  var pvFim = new Date('2026-11-16T03:00:00Z'); // 00h BRT = 03h UTC
-  if (new Date() >= pvFim || location.search.indexOf('valor-normal') > -1) {
-    document.documentElement.classList.remove('pv');
-  }
 </script>
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Playfair+Display:wght@500;600;700&family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/AlexBrush-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
+@font-face{font-family:'Alex Brush';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/AlexBrush-400-normal.woff2) format('woff2');}
+@font-face{font-family:'Montserrat';font-style:italic;font-weight:400;font-display:swap;src:url(fonts/Montserrat-400-italic.woff2) format('woff2');}
+@font-face{font-family:'Montserrat';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/Montserrat-400-normal.woff2) format('woff2');}
+@font-face{font-family:'Montserrat';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/Montserrat-500-normal.woff2) format('woff2');}
+@font-face{font-family:'Montserrat';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/Montserrat-600-normal.woff2) format('woff2');}
+@font-face{font-family:'Montserrat';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/Montserrat-700-normal.woff2) format('woff2');}
+@font-face{font-family:'Playfair Display';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/PlayfairDisplay-500-normal.woff2) format('woff2');}
+@font-face{font-family:'Playfair Display';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/PlayfairDisplay-600-normal.woff2) format('woff2');}
+@font-face{font-family:'Playfair Display';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/PlayfairDisplay-700-normal.woff2) format('woff2');}
+
   /* ============================================================
      CHAMA QUE VEM — PRESENCIAL 12/12
      Paleta: papel creme, vinho, dourado e verde sálvia.
@@ -170,7 +171,7 @@
     font-weight:700;
     font-size:clamp(28px, 5.5vw, 40px);
     letter-spacing:0.03em;
-    margin-bottom:18px;
+    margin:16px 0 4px;
     clip-path: polygon(
       0% 8%, 4% 0%, 9% 6%, 15% 1%, 21% 7%, 27% 2%, 33% 8%, 39% 1%,
       45% 6%, 51% 0%, 57% 7%, 63% 2%, 69% 8%, 75% 1%, 81% 6%, 87% 0%,
@@ -244,17 +245,17 @@
      assim a data e o botão continuam acima da dobra. */
   @media (min-width:900px){
     .hero-main{
-      grid-template-columns:1.02fr 0.98fr;
+      grid-template-columns:0.9fr 1.1fr;
       column-gap:48px;
       align-items:center;
       justify-items:start;
-      max-width:1040px;
+      max-width:1180px;
       text-align:left;
       grid-template-areas:
         "kicker art"
         "logo   art"
-        "tag    art"
         "badge  art"
+        "tag    art"
         "meta   art"
         "place  art"
         "btn    art";
@@ -799,7 +800,7 @@
   }
 
   /* PROGRAMAÇÃO */
-  .prog-grid{display:grid; grid-template-columns:1.25fr 0.75fr; gap:56px; align-items:start;}
+  .prog-grid{display:grid; grid-template-columns:minmax(0,760px); justify-content:center; gap:56px; align-items:start;}
   .prog-foto{
     overflow:hidden;
     border-radius:14px;
@@ -1235,14 +1236,30 @@
     .tl-progress{transform:scaleY(1) !important;}
     .faq-a{transition:none !important;}
   }
+
+  .kit-lista{list-style:none; margin:0 0 22px; padding:0; display:grid; gap:10px;}
+  .kit-lista li{position:relative; padding-left:26px; color:rgba(247,239,220,0.9); font-size:17px; line-height:1.45;}
+  .kit-lista li::before{content:"✦"; position:absolute; left:0; top:1px; color:var(--gold); font-size:14px;}
+  .kit-lista li strong{color:var(--paper); font-weight:600;}
+
+  .hero-art.hero-foto{width:min(620px, 94vw); aspect-ratio:5/4; object-fit:cover; border-radius:10px; border:0; margin:10px 0 18px; filter:none; box-shadow:0 22px 50px rgba(76,10,24,0.22);}
+  @media (min-width:900px){ .hero-art.hero-foto{width:min(600px, 50vw); margin:0;} }
+
+  /* Mosaico "Por dentro do kit" */
+  .mosaico{display:grid; grid-template-columns:repeat(2,1fr); grid-auto-rows:320px; gap:14px;}
+  .mosaico figure{position:relative; margin:0; overflow:hidden; border-radius:12px; box-shadow:0 14px 34px rgba(76,10,24,0.18); background:var(--paper-dim);}
+  .mosaico img{width:100%; height:100%; object-fit:cover; display:block; transition:transform .8s var(--ease-out);}
+  .mosaico figure:hover img{transform:scale(1.04);}
+  .mosaico figcaption{position:absolute; left:0; right:0; bottom:0; padding:30px 16px 12px; color:var(--paper); font-size:12px; font-weight:600; letter-spacing:.14em; text-transform:uppercase; background:linear-gradient(to top, rgba(58,16,25,0.78), rgba(58,16,25,0));}
+  .mosaico .w2{grid-column:span 2;}
+  .mosaico .t2{grid-row:span 2;}
+  @media (max-width:720px){
+    .mosaico{grid-auto-rows:190px; gap:10px;}
+    .mosaico figcaption{font-size:10px; padding:24px 10px 8px;}
+  }
 </style>
 </head>
 <body>
-
-  <!-- TARJA DE PRÉ-VENDA (só aparece em ?pre-venda) -->
-  <div class="pv-tarja">
-    <span class="pv-estrela">✦</span> Pré-venda: <strong>4x R$82,50</strong> sem juros — encerra em <span class="pv-relogio" id="pv-countdown">--:--:--</span>
-  </div>
 
   <!-- HERO -->
   <section class="hero">
@@ -1250,21 +1267,20 @@
     <div class="hero-overlay"></div>
     <div class="hero-content">
       <div class="hero-main">
-        <p class="hero-kicker">Serra carioca · Yoga e criatividade · Metas 2027</p>
+        <p class="hero-kicker">Kit exclusivo + Aula gravada</p>
         <h1><img class="hero-logo" src="images/logo-chama-que-vem.webp" alt="Chama Que Vem — Amartt"></h1>
-        <p class="tagline">Um dia para intencionar seu novo ano!</p>
+        <div class="date-badge">2027</div>
+        <p class="tagline">O ritual de planejar seu novo ano, na sua casa!</p>
 
-        <img class="hero-art" src="images/hero-livia-julia-sol.webp" alt="Lívia Amartt e Julia Sancho, facilitadoras do Chama Que Vem">
+        <img class="hero-art hero-foto" src="images/kit-capa.webp" alt="Kit Chama Que Vem 2027: calendário, metas mês a mês, aula gravada, carta de tarot, caderninho e mapa de metas">
 
-        <div class="date-badge">12 / 12</div>
-        <div class="hero-meta">Sábado · <strong>9h às 17h</strong></div>
-        <div class="hero-place"><span class="pin">◆</span> EcoSítio Arco-íris · Lumiar — Nova Friburgo/RJ</div>
+        <div class="hero-meta"><strong>Kit de Papelaria + Aula gravada</strong> Chama Que Vem</div>
+        <div class="hero-place"><span class="pin">◆</span> Frete incluso para todo o Brasil</div>
 
-        <a href="https://www.asaas.com/000/c/8fmk1caagjf6zmyo" class="btn btn-primary so-normal">Quero garantir minha vaga</a>
-        <a href="https://www.asaas.com/000/c/4q7ubt0zavdc50t4" class="btn btn-primary so-pv">Quero garantir minha vaga</a>
+        <a href="#ingressos" class="btn btn-primary">Quero o meu kit</a>
       </div>
 
-      <div class="scroll-cue"><span class="cue-line"></span><span class="cue-text">Role para conhecer o encontro</span></div>
+      <div class="scroll-cue"><span class="cue-line"></span><span class="cue-text">Role para conhecer o kit</span></div>
     </div>
   </section>
 
@@ -1273,20 +1289,19 @@
     <div class="wrap">
       <div class="quem-grid">
         <div class="quem-text" data-stagger="90">
-          <span class="badge-inedito stagger-item">Edição presencial · 1 dia inteiro</span>
+          <span class="badge-inedito stagger-item">Kit + aula gravada · frete incluso</span>
           <p class="eyebrow stagger-item" style="margin-bottom:16px;">O convite</p>
-          <p class="stagger-item"><strong>Uma pausa revitalizante para iniciar um novo ano alinhada aos seus desejos e propósito.</strong></p>
-          <p class="stagger-item">Yoga, meditação, dinâmicas em grupo, atividades criativas mão na massa e muita cura para abrirmos 2027 com chave de ouro!</p>
-          <p class="stagger-item">Em meio à natureza da serra carioca, no <strong>EcoSítio Arco-íris</strong>, em Lumiar — Nova Friburgo/RJ. Um dia inteiro longe da correria, entre mulheres que sonham e realizam.</p>
-          <p class="stagger-item">O Chama Que Vem existe desde 2017 e já teve <strong>mais de 30 edições</strong> entre online e presencial. Dessa vez, subimos a serra carioca para <strong>um dia imersivo na natureza</strong>.</p>
+          <p class="stagger-item"><strong>Uma pausa para iniciar o novo ano alinhada aos seus desejos e propósito, no seu tempo e no conforto da sua casa.</strong></p>
+          <p class="stagger-item">Você recebe em casa a papelaria do nosso ritual e uma aula gravada com toda a condução para construir suas metas de 2027: papel, caneta, cor e tempo pra sentir onde a sua vida quer ir.</p>
+          <p class="stagger-item">O Chama Que Vem existe desde 2017 e já teve <strong>mais de 30 edições</strong> entre online e presencial. Agora, o ritual cabe numa caixa e chega até você, em qualquer lugar do Brasil.</p>
         </div>
         <ul class="quem-list" data-stagger="80">
           <li class="stagger-item">Você chega no fim do ano exausta, sem tempo de olhar pra dentro</li>
           <li class="stagger-item">Sente que o ano passou e você não parou pra celebrar o que viveu</li>
           <li class="stagger-item">Quer começar 2027 com direção — e não no piloto automático</li>
-          <li class="stagger-item">Sente falta de estar entre mulheres, em roda, com tempo de verdade</li>
           <li class="stagger-item">Quer intencionar carreira, família e amor no mesmo lugar</li>
-          <li class="stagger-item">Precisa de um dia só seu, na natureza, pra respirar e sonhar</li>
+          <li class="stagger-item">Gosta de planejar no papel, com as próprias mãos</li>
+          <li class="stagger-item">Precisa de um momento só seu pra respirar e sonhar</li>
         </ul>
       </div>
     </div>
@@ -1297,7 +1312,7 @@
     <div class="quote-bg" data-parallax="0.3"></div>
     <div class="quote-overlay">
       <div class="script quote-script">O seu 2027 começa aqui</div>
-      <p class="quote-tag">No dia 12 de dezembro, em Lumiar</p>
+      <p class="quote-tag">No seu tempo, do seu jeito</p>
     </div>
     <div class="quote-content"></div>
   </section>
@@ -1306,42 +1321,42 @@
   <section class="section section-alt">
     <div class="wrap">
       <div class="section-head reveal">
-        <p class="eyebrow">O que vamos vivenciar</p>
-        <h2>Quatro momentos para fechar um ciclo e abrir o próximo</h2>
-        <p>Um dia construído em camadas: corpo, memória, criação e intenção. Tudo com o jeito Amartt e Ju Sancho de conduzir — criativo, com conexão, acolhimento e muita mão na massa.</p>
+        <p class="eyebrow">Como funciona</p>
+        <h2>Um ritual em quatro movimentos para abrir o próximo ciclo</h2>
+        <p>Tudo com o jeito Amartt de conduzir — criativo, com conexão e muita mão na massa. Você faz no seu ritmo, sozinha ou acompanhada.</p>
       </div>
       <div class="rose-rule"></div>
       <div class="base-grid" data-stagger="100">
         <div class="base-card">
-          <div class="base-foto"><img src="images/vivencia-pratica.webp" alt="Mulheres em prática de yoga, com os braços para o alto"></div>
+          <div class="base-foto"><img src="images/kit-foto-caderno-aberto.webp" alt="Mulher lendo o caderninho com os exercícios Meditação criativa e Retrô 2026"></div>
           <div class="base-txt">
-            <p class="eyebrow">Yoga &amp; meditação</p>
-            <h3>Chegar ao corpo antes de chegar ao papel</h3>
-            <p>Nossa coprodutora, Julia Sancho, abre o dia com uma prática de yoga e meditação para respirarmos, desacelerarmos e aterrissarmos de verdade na serra.</p>
+            <p class="eyebrow">Aula gravada</p>
+            <h3>Chama Que Vem em aula gravada</h3>
+            <p>Meditação, retrospectiva do ano e um mergulho sensível para dentro, para intencionar um novo ano com presença e direção.</p>
           </div>
         </div>
         <div class="base-card">
-          <div class="base-foto"><img src="images/vivencia-escrevendo.webp" alt="Participante escrevendo durante a vivência"></div>
+          <div class="base-foto"><img src="images/kit-foto-tarot-mundo.webp" alt="Carta de tarot O Mundo nas mãos"></div>
           <div class="base-txt">
-            <p class="eyebrow">Autoconhecimento</p>
-            <h3>Reconexão com a sua essência manifestadora</h3>
-            <p>Momento de olhar para o ano que passou, ressignificar espaços internos e fortalecer suas potências — o que você quer levar pra 2027 e o que fica pra trás.</p>
+            <p class="eyebrow">Carta de tarot</p>
+            <h3>A carta de tarô do seu ano</h3>
+            <p>Uma carta para guiar a sua intenção em 2027: um recado simbólico para levar com você durante todo o ciclo.</p>
           </div>
         </div>
         <div class="base-card">
-          <div class="base-foto"><img src="images/vivencia-abraco.webp" alt="Roda de mulheres abraçadas"></div>
+          <div class="base-foto"><img src="images/kit-foto-mapa-metas.webp" alt="Mapa de metas sendo montado com recortes e colagens"></div>
           <div class="base-txt">
-            <p class="eyebrow">Acolhimento</p>
-            <h3>Escuta, partilha e mulheres que se somam</h3>
-            <p>Uma roda de verdade: espaço pra falar, pra ouvir e pra ser ouvida. É onde a gente percebe que não está sozinha — e onde nascem conexões, parcerias e amizades que seguem depois do dia.</p>
+            <p class="eyebrow">Mapa de Metas</p>
+            <h3>Elementos para a criação do seu Mapa de Metas</h3>
+            <p>Pôster, folhas para recortar e colar e o caderninho das dinâmicas: tudo para montar, com as próprias mãos, o mapa dos seus sonhos para 2027.</p>
           </div>
         </div>
         <div class="base-card">
-          <div class="base-foto"><img src="images/vivencia-grupo.webp" alt="Grupo de mulheres criando seus mapas de metas"></div>
+          <div class="base-foto"><img src="images/kit-foto-metas-mes.webp" alt="Pôster de metas mês a mês 2027"></div>
           <div class="base-txt">
-            <p class="eyebrow">Mapa de Metas 2027</p>
-            <h3>A dinâmica criativa mão na massa</h3>
-            <p>Carreira, família, amor: você sai com o seu Mapa de Sonhos &amp; Metas construído no papel, com as próprias mãos — e com o Kit Mágico pra continuar em casa.</p>
+            <p class="eyebrow">Meta mês a mês</p>
+            <h3>Para não perder de vista</h3>
+            <p>Do calendário ao quadro de metas mês a mês, seu plano fica visível na parede o ano inteiro.</p>
           </div>
         </div>
       </div>
@@ -1353,19 +1368,28 @@
     <div class="wrap">
       <div class="kit-comp">
         <div class="kit-foto reveal">
-          <img src="images/kit-magico.webp" alt="Kit Mágico Chama Que Vem: caderno, pôster, stickers e papelaria exclusiva">
+          <img src="images/kit-papelaria-sol.webp" style="aspect-ratio:3/2;" alt="Papelaria do Chama Que Vem 2027 sobre a mesa: calendário A3, metas mês a mês, mapa de metas, caderninhos e cartas de tarot">
         </div>
         <div class="kit-painel" data-stagger="90">
-          <p class="eyebrow stagger-item">Kit Mágico</p>
-          <h2 class="stagger-item">Uma papelaria exclusiva, criada só para esse dia</h2>
-          <p class="stagger-item">Cada participante recebe o <strong>Kit Mágico</strong>: a papelaria autoral do Chama Que Vem, com todas as páginas das dinâmicas que faremos juntas.</p>
-          <p class="stagger-item">Planejar, aqui, não é preencher planilha fria. É um ritual — papel, caneta, cor e tempo pra sentir onde a sua vida quer ir. Por isso cada peça é pensada pra ser vivida com presença, não preenchida no automático.</p>
-          <p class="stagger-item">Você leva o kit pra casa. Ele continua trabalhando com você o ano inteiro.</p>
-          <span class="kit-selo stagger-item">✦ Incluso no seu ingresso</span>
+          <p class="eyebrow stagger-item">O Kit</p>
+          <h2 class="stagger-item">Toda a papelaria de 2027 do nosso ritual</h2>
+          <p class="stagger-item">Planejar, aqui, não é preencher planilha fria. É um ritual. Por isso cada peça é pensada pra ser vivida com presença, não preenchida no automático.</p>
+          <ul class="kit-lista stagger-item">
+            <li><strong>1 calendário A3</strong> 2027</li>
+            <li><strong>1 pôster A3</strong> de metas mês a mês</li>
+            <li><strong>1 pôster</strong> para fazer o seu mapa de metas</li>
+            <li><strong>1 caderninho</strong> para escrever sobre as dinâmicas</li>
+            <li><strong>1 aula gravada</strong> com toda a condução para fazer suas metas pro ano</li>
+            <li><strong>1 planner semanal</strong> (arte da edição passada)</li>
+            <li><strong>1 carta de tarot</strong> pro seu ano</li>
+            <li><strong>3 folhas</strong> para recortar e colar</li>
+          </ul>
+          <span class="kit-selo stagger-item">✦ Frete incluso para todo o Brasil</span>
         </div>
       </div>
     </div>
   </section>
+
 
   <!-- DEPOIMENTOS -->
   <section class="section section-alt">
@@ -1394,124 +1418,101 @@
     </div>
   </section>
 
-  <!-- INGRESSOS -->
+  <!-- COMPRA -->
   <section class="section" id="ingressos">
     <div class="wrap">
       <div class="section-head reveal" style="margin-left:auto; margin-right:auto; text-align:center;">
-        <p class="eyebrow">Ingressos</p>
-        <h2>Garanta a sua vaga</h2>
-        <p>São vagas limitadas — o espaço comporta um grupo pequeno, e é assim que esse dia funciona.</p>
+        <p class="eyebrow">Garanta o seu</p>
+        <h2>Kit Chama Que Vem 2027</h2>
+        <p>Tudo que você precisa para ritualizar o seu ano, entregue na sua casa.</p>
       </div>
       <div class="tickets">
         <div class="ticket ticket-premium">
-          <div class="ticket-flag so-normal">Vagas limitadas</div>
-          <div class="ticket-flag so-pv">Pré-venda</div>
+          <div class="ticket-flag">Frete incluso</div>
           <div class="ticket-top">
-            <p class="eyebrow">Ingresso</p>
-            <h3>Chama Que Vem presencial</h3>
-            <p class="ticket-sub">12 de dezembro · 9h às 17h · Lumiar — NF/RJ</p>
-            <div class="ticket-price so-normal">3x R$119<span class="parcela">sem juros no cartão</span></div>
-            <div class="ticket-price so-pv">4x R$82,50<span class="parcela">sem juros no cartão</span></div>
+            <p class="eyebrow">Kit completo</p>
+            <h3>Chama Que Vem 2027</h3>
+            <p class="ticket-sub">Aula gravada + papelaria do ritual · todo o Brasil</p>
+            <div class="ticket-price">R$147<span class="parcela">com frete incluso para todo o Brasil</span></div>
           </div>
           <div class="ticket-perf"></div>
           <div class="ticket-body">
             <ul>
-              <li><strong>Dia completo</strong> com 8h de atividades</li>
-              <li>Prática de <strong>yoga e meditação</strong> com Julia Sancho</li>
-              <li>Dinâmicas de autoconhecimento e roda de acolhimento</li>
-              <li>Construção do seu <strong>Mapa de Metas 2027</strong></li>
-              <li><strong>Kit Mágico</strong> — papelaria exclusiva Chama Que Vem</li>
-              <li><strong>Almoço e lanche da tarde</strong> inclusos</li>
+              <li><strong>1 calendário A3</strong> 2027</li>
+              <li><strong>1 pôster A3</strong> de metas mês a mês</li>
+              <li><strong>1 pôster</strong> para fazer o seu mapa de metas</li>
+              <li><strong>1 caderninho</strong> para escrever sobre as dinâmicas</li>
+              <li><strong>1 aula gravada</strong> com toda a condução das suas metas</li>
+              <li><strong>1 planner semanal</strong> (arte da edição passada)</li>
+              <li><strong>1 carta de tarot</strong> pro seu ano</li>
+              <li><strong>3 folhas</strong> para recortar e colar</li>
             </ul>
             <div class="ticket-cta">
-              <a href="https://www.asaas.com/000/c/8fmk1caagjf6zmyo" class="btn btn-shimmer so-normal">Quero minha vaga</a>
-              <a href="https://www.asaas.com/000/c/4q7ubt0zavdc50t4" class="btn btn-shimmer so-pv">Quero minha vaga</a>
-              <p class="ticket-note so-pv">Valor de pré-venda · até domingo, 15/11</p>
-              <p class="ticket-note ticket-pix">Pague no Pix com 7% de desconto — <a href="https://wa.me/5521997444488?text=Ol%C3%A1!%20Quero%20garantir%20minha%20vaga%20no%20Chama%20Que%20Vem%20e%20prefiro%20pagar%20no%20Pix%20com%20desconto." target="_blank" rel="noopener">Peça aqui o seu link</a></p>
+              <a href="https://www.asaas.com/000/c/252dagh5m28nzmmq" class="btn btn-shimmer">Quero meu kit</a>
+              <p class="ticket-note">Frete para todo o Brasil já incluso no valor</p>
             </div>
           </div>
         </div>
       </div>
-      <p class="lote-aviso so-pv">Depois de <strong>15/11</strong>, o ingresso volta ao valor normal. Quem quiser dormir na serra, temos <strong>hospedagem no próprio EcoSítio</strong> em quartos duplos, triplos e quádruplos — veja nas perguntas frequentes.</p>
-      <p class="lote-aviso so-normal">Quem quiser dormir na serra, temos <strong>hospedagem no próprio EcoSítio</strong> em quartos duplos, triplos e quádruplos — veja nas perguntas frequentes.</p>
     </div>
   </section>
 
-  <!-- PROGRAMAÇÃO -->
-  <section class="section section-alt" data-om-label="programação">
+  <!-- COMO USAR -->
+  <section class="section section-alt" data-om-label="passo a passo">
     <div class="wrap">
       <div class="section-head reveal">
-        <p class="eyebrow">Programação</p>
-        <h2>Como será o nosso dia na serra</h2>
-        <p>Das 9h às 17h, com almoço e lanche da tarde inclusos. Um dia desenhado para começar no corpo e terminar no papel.</p>
+        <p class="eyebrow">Passo a passo</p>
+        <h2>Como viver o seu ritual em casa</h2>
+        <p>Separe uma tarde ou uma noite só sua. Um café, uma música e o kit na mesa.</p>
       </div>
       <div class="prog-grid">
       <div class="timeline">
         <div class="tl-progress"></div>
         <div class="tl-item">
-          <p class="tl-time">9h00</p>
-          <h4>Chegada e boas-vindas</h4>
-          <p>Acolhimento no EcoSítio Arco-íris, café e a abertura da nossa roda.</p>
+          <p class="tl-time">Passo 1</p>
+          <h4>Receba e abra o kit</h4>
+          <p>Reserve um tempo só seu, com canetas coloridas, tesoura, cola e revistas ou imagens impressas por perto.</p>
         </div>
         <div class="tl-item">
-          <p class="tl-time">9h30</p>
-          <h4>Yoga e meditação</h4>
-          <p>Prática inicial conduzida por Julia Sancho, para respirar, desacelerar e chegar de verdade.</p>
+          <p class="tl-time">Passo 2</p>
+          <h4>Assista à aula gravada</h4>
+          <p>Siga a condução para olhar o ano que passou e escolher o que leva para 2027.</p>
         </div>
         <div class="tl-item">
-          <p class="tl-time">11h00</p>
-          <h4>Autoconhecimento</h4>
-          <p>Fechamento do ciclo: o que foi vivido em 2026, o que fica e o que vai embora.</p>
+          <p class="tl-time">Passo 3</p>
+          <h4>Monte o seu Mapa de Metas</h4>
+          <p>Carreira, família e amor no pôster, com as folhas de recortar e colar e o caderninho das dinâmicas.</p>
         </div>
         <div class="tl-item">
-          <p class="tl-time">13h00</p>
-          <h4>Almoço no sítio</h4>
-          <p>Incluso no seu ingresso. Um respiro real no meio do dia, com tempo de conversa e de natureza.</p>
+          <p class="tl-time">Passo 4</p>
+          <h4>Distribua as metas mês a mês</h4>
+          <p>Transfira o mapa para o pôster de metas mensais, distribuindo seus objetivos ao longo dos 12 meses.</p>
         </div>
         <div class="tl-item">
-          <p class="tl-time">14h00</p>
-          <h4>Mapa de Metas 2027</h4>
-          <p>A dinâmica criativa mão na massa: carreira, família e amor no papel, com o Kit Mágico.</p>
-        </div>
-        <div class="tl-item">
-          <p class="tl-time">15h30</p>
-          <h4>Roda de acolhimento e encerramento</h4>
-          <p>Partilhas, lanche da tarde e o ritual de fechamento do nosso dia.</p>
+          <p class="tl-time">Passo 5</p>
+          <h4>Cole na parede</h4>
+          <p>Pendure o calendário 2027 e o quadro de metas mês a mês onde você vê todo dia, e guarde a carta de tarot como a intenção do seu ano.</p>
         </div>
       </div>
-        <div class="prog-foto reveal">
-          <img src="images/kit-mesa.webp" alt="Planner, pôster e canetas do Chama Que Vem sobre a mesa">
-        </div>
       </div>
-      <p class="tl-note">O encontro pode se estender um pouco além das 17h — reserve o dia inteiro e venha sem pressa.</p>
     </div>
   </section>
 
-  <!-- FACILITADORAS -->
+  <!-- FACILITADORA -->
   <section class="section">
     <div class="wrap">
       <div class="section-head reveal">
-        <p class="eyebrow">Facilitadoras</p>
-        <h2>Quem conduz esse dia com você</h2>
+        <p class="eyebrow">Condução</p>
+        <h2>Quem conduz esse ritual com você</h2>
       </div>
-      <div class="facil-grid">
+      <div class="facil-grid" style="grid-template-columns:minmax(0,520px); justify-content:center;">
         <div class="facil reveal">
           <div class="facil-frame"><img src="images/livia-retrato.webp" alt="Lívia Amartt"></div>
           <p class="role">Mentora de negócios · Estrategista de marca</p>
           <h3>Lívia Amartt</h3>
           <p>Sou mentora de negócios e estrategista de marca, atuo no digital há 10 anos e sou fundadora do <strong>Chama Que Vem, que existe desde 2017</strong> — e também estou à frente da Imana.</p>
           <p>Me realizo contribuindo para o desabrochar de pessoas e marcas: o reencontro do chamado do coração com a nossa força de realização.</p>
-          <p>Hoje moro em Lumiar — NF com meu marido e minha filha, um sonho manifestado. Amo uma boa trilha, um dia na cachu e também um sofá relax.</p>
           <span class="about-signature">Lívia Amartt</span>
-        </div>
-        <div class="facil reveal">
-          <div class="facil-frame"><img src="images/julia-retrato.webp" alt="Julia Sancho"></div>
-          <p class="role">Professora de yoga · Fundadora SOMA Yoga Shala</p>
-          <h3>Julia Sancho</h3>
-          <p>Apaixonada por yoga e fundadora do <strong>SOMA Yoga Shala</strong>, seu espaço de práticas em Nova Friburgo, ativo desde 2020. Estudiosa da cultura e da <strong>astrologia védica</strong>.</p>
-          <p>Libriana, com alma solar, mas que vê beleza nos dias frios e nublados. Ama um bom café, viajar, conhecer culturas e pessoas. Se emociona fácil — com as belezas e também com as dificuldades da vida.</p>
-          <p>Movida a ideias, sonhos e afetos, com os pés bem firmes no chão. É ela quem conduz a nossa prática de abertura.</p>
-          <span class="about-signature">Julia Sancho</span>
         </div>
       </div>
     </div>
@@ -1526,56 +1527,47 @@
       </div>
       <div class="faq">
         <div class="faq-item">
-          <button class="faq-q" aria-expanded="false">Posso dormir no local? Como funciona a hospedagem?<span class="faq-icon"></span></button>
+          <button class="faq-q" aria-expanded="false">O frete está incluso mesmo?<span class="faq-icon"></span></button>
           <div class="faq-a"><div class="faq-a-inner">
-            <p>Sim. O EcoSítio Arco-íris tem acomodações e você pode chegar na véspera ou ficar depois do encontro, em <strong>quartos duplos, triplos ou quádruplos</strong>. A hospedagem é opcional e não está inclusa no ingresso.</p>
-            <p>Chame o <a href="https://wa.me/5522998888545?text=Estou%20com%20uma%20d%C3%BAvida%20sobre%20o%20evento%20presencial%20Chama%20Que%20Vem%2027" target="_blank" rel="noopener">time Amartt no WhatsApp</a> para consultar valores e disponibilidade, e para combinarmos com quem você divide o quarto.</p>
+            <p>Sim. O valor de <strong>R$147</strong> já inclui o frete para <strong>todo o Brasil</strong>. Você não paga nada a mais na entrega.</p>
           </div></div>
           <span class="faq-fill"></span>
         </div>
         <div class="faq-item">
-          <button class="faq-q" aria-expanded="false">Onde fica Lumiar e como eu chego?<span class="faq-icon"></span></button>
+          <button class="faq-q" aria-expanded="false">O que vem no kit?<span class="faq-icon"></span></button>
           <div class="faq-a"><div class="faq-a-inner">
-            <p>Lumiar é um distrito de Nova Friburgo, na serra carioca. O mais indicado é ir de carro.</p>
-            <p>Se você não tiver como vir, sinalize para o <a href="https://wa.me/5522998888545?text=Estou%20com%20uma%20d%C3%BAvida%20sobre%20o%20evento%20presencial%20Chama%20Que%20Vem%2027" target="_blank" rel="noopener">time Amartt</a> que te ajudamos a encontrar uma carona com outras participantes.</p>
+            <p>1 calendário A3 2027, 1 pôster A3 de metas mês a mês, 1 pôster para fazer o seu mapa de metas, 1 caderninho para escrever sobre as dinâmicas, 1 planner semanal (arte da edição passada), 1 carta de tarot pro seu ano e 3 folhas para recortar e colar. Além disso, você tem acesso a 1 aula gravada com toda a condução para fazer suas metas pro ano.</p>
           </div></div>
           <span class="faq-fill"></span>
         </div>
         <div class="faq-item">
-          <button class="faq-q" aria-expanded="false">A alimentação está inclusa?<span class="faq-icon"></span></button>
+          <button class="faq-q" aria-expanded="false">Preciso de algo além do kit?<span class="faq-icon"></span></button>
           <div class="faq-a"><div class="faq-a-inner">
-            <p>Sim. <strong>Almoço e lanche da tarde estão inclusos</strong> no seu ingresso, servidos no próprio sítio. O almoço é às 13h e o lanche no fim da tarde, antes do encerramento.</p>
-            <p>Se você tem alguma restrição alimentar, avise o <a href="https://wa.me/5522998888545?text=Estou%20com%20uma%20d%C3%BAvida%20sobre%20o%20evento%20presencial%20Chama%20Que%20Vem%2027" target="_blank" rel="noopener">time Amartt no WhatsApp</a> ao se inscrever.</p>
+            <p>O kit traz toda a papelaria. Para as dinâmicas, recomendamos ter à mão canetas coloridas, tesoura e cola (as 3 folhas são para recortar e colar), além de <strong>revistas e/ou imagens impressas</strong> para compor o seu mapa de metas.</p>
           </div></div>
           <span class="faq-fill"></span>
         </div>
         <div class="faq-item">
-          <button class="faq-q" aria-expanded="false">Preciso levar algum material?<span class="faq-icon"></span></button>
+          <button class="faq-q" aria-expanded="false">Quanto tempo leva e posso fazer em outro dia?<span class="faq-icon"></span></button>
           <div class="faq-a"><div class="faq-a-inner">
-            <p>Cada participante recebe o <strong>Kit Mágico</strong> com toda a papelaria das dinâmicas. Recomendamos trazer canetas coloridas e um caderno para anotar insights.</p>
-            <p>Venha com roupa confortável para a prática de yoga e para o dia na serra.</p>
+            <p>Separe <strong>pelo menos 3 horas</strong> para completar todo o ritual. Pode levar mais, e você também pode fazer aos poucos, em etapas.</p>
+            <p>A aula é gravada, então você assiste quando e quantas vezes quiser, no seu ritmo, e vive as dinâmicas com presença.</p>
           </div></div>
           <span class="faq-fill"></span>
         </div>
         <div class="faq-item">
-          <button class="faq-q" aria-expanded="false">O encontro é só para mulheres?<span class="faq-icon"></span></button>
+          <button class="faq-q" aria-expanded="false">Como e quando recebo o kit e a aula?<span class="faq-icon"></span></button>
           <div class="faq-a"><div class="faq-a-inner">
-            <p>Sim. O Chama Que Vem é um encontro destinado a mulheres — as rodas de escuta e partilha são construídas a partir disso.</p>
-          </div></div>
-          <span class="faq-fill"></span>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q" aria-expanded="false">Tomo remédio controlado, posso participar?<span class="faq-icon"></span></button>
-          <div class="faq-a"><div class="faq-a-inner">
-            <p>Vai depender do seu quadro clínico e da liberação do seu médico. Como teremos dinâmicas de autoconhecimento, recomendamos vir somente se estiver se sentindo equilibrada internamente para acessar espaços internos sensíveis.</p>
+            <p>Você recebe o kit em <strong>até 15 dias</strong> após o seu pedido. Os envios são feitos via <strong>Sedex</strong>.</p>
+            <p>Para combinar o acesso à aula ou tirar qualquer dúvida, chame o <a href="https://wa.me/5522998888545?text=Estou%20com%20uma%20d%C3%BAvida%20sobre%20o%20Kit%20Chama%20Que%20Vem%202027" target="_blank" rel="noopener">time Amartt no WhatsApp</a>. A gente responde pessoalmente.</p>
           </div></div>
           <span class="faq-fill"></span>
         </div>
         <div class="faq-item">
           <button class="faq-q" aria-expanded="false">Como funciona a política de reembolso?<span class="faq-icon"></span></button>
           <div class="faq-a"><div class="faq-a-inner">
-            <p>Avisando com até 1 mês de antecedência, devolvemos 100% do valor pago. Em caso de cancelamento com até 15 dias de antecedência, devolvemos 50%. A partir de 10 dias antes do encontro não reembolsamos mais, mas podemos avaliar seu caso e deixar um crédito em serviços e produtos da Amartt.</p>
-            <p>Lembrando que, por lei, você tem até 7 dias após a compra online para desistir com reembolso integral.</p>
+            <p>Por ser um produto físico, você tem <strong>7 dias, a partir da data em que recebeu o kit em casa</strong>, para desistir da compra.</p>
+            <p>Nesse caso, é só nos avisar e enviar o kit de volta dentro desse prazo, <strong>em perfeito estado</strong>. Assim que ele chegar até nós e confirmarmos que está íntegro, devolvemos o valor pago. Se o produto voltar com avarias, não conseguimos fazer o reembolso.</p>
           </div></div>
           <span class="faq-fill"></span>
         </div>
@@ -1584,7 +1576,7 @@
       <div class="zap-bloco reveal">
         <h3>Ficou com alguma dúvida?</h3>
         <p>Fale com o time Amartt no WhatsApp — a gente responde pessoalmente, sem robô.</p>
-        <a href="https://wa.me/5522998888545?text=Estou%20com%20uma%20d%C3%BAvida%20sobre%20o%20evento%20presencial%20Chama%20Que%20Vem%2027" target="_blank" rel="noopener" class="btn btn-zap">
+        <a href="https://wa.me/5522998888545?text=Estou%20com%20uma%20d%C3%BAvida%20sobre%20o%20Kit%20Chama%20Que%20Vem%202027" target="_blank" rel="noopener" class="btn btn-zap">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.76-1.66-2.06-.17-.3-.02-.46.13-.61.14-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.01-1.04 2.47s1.06 2.86 1.21 3.06c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35M12.05 21.8h-.01a9.8 9.8 0 0 1-4.99-1.37l-.36-.21-3.71.97.99-3.62-.23-.37a9.78 9.78 0 0 1-1.5-5.22c0-5.4 4.4-9.8 9.81-9.8 2.62 0 5.08 1.02 6.93 2.88a9.74 9.74 0 0 1 2.87 6.93c0 5.41-4.4 9.81-9.8 9.81M20.52 3.45A11.76 11.76 0 0 0 12.05 0C5.5 0 .17 5.33.16 11.88c0 2.1.55 4.14 1.6 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.69 1.45h.01c6.55 0 11.88-5.33 11.88-11.88 0-3.17-1.24-6.16-3.48-8.4"/></svg>
           Fale conosco no WhatsApp
         </a>
@@ -1593,52 +1585,23 @@
   </section>
 
   <!-- BOTÃO FLUTUANTE DE WHATSAPP -->
-  <a href="https://wa.me/5522998888545?text=Estou%20com%20uma%20d%C3%BAvida%20sobre%20o%20evento%20presencial%20Chama%20Que%20Vem%2027" target="_blank" rel="noopener" class="zap-float" aria-label="Fale conosco no WhatsApp">
+  <a href="https://wa.me/5522998888545?text=Estou%20com%20uma%20d%C3%BAvida%20sobre%20o%20Kit%20Chama%20Que%20Vem%202027" target="_blank" rel="noopener" class="zap-float" aria-label="Fale conosco no WhatsApp">
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.76-1.66-2.06-.17-.3-.02-.46.13-.61.14-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.01-1.04 2.47s1.06 2.86 1.21 3.06c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35M12.05 21.8h-.01a9.8 9.8 0 0 1-4.99-1.37l-.36-.21-3.71.97.99-3.62-.23-.37a9.78 9.78 0 0 1-1.5-5.22c0-5.4 4.4-9.8 9.81-9.8 2.62 0 5.08 1.02 6.93 2.88a9.74 9.74 0 0 1 2.87 6.93c0 5.41-4.4 9.81-9.8 9.81M20.52 3.45A11.76 11.76 0 0 0 12.05 0C5.5 0 .17 5.33.16 11.88c0 2.1.55 4.14 1.6 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.69 1.45h.01c6.55 0 11.88-5.33 11.88-11.88 0-3.17-1.24-6.16-3.48-8.4"/></svg>
     <span class="zap-label">Tire suas dúvidas</span>
   </a>
 
   <!-- CTA FINAL -->
   <section class="final-cta reveal">
-    <div class="script">Sábado, 12 de dezembro | 9h</div>
-    <h2>Um dia inteiro na serra para fechar 2026 em paz e abrir 2027 com chave de ouro.</h2>
-    <a href="https://www.asaas.com/000/c/8fmk1caagjf6zmyo" class="btn btn-primary btn-shimmer so-normal">Quero garantir minha vaga</a>
-    <a href="https://www.asaas.com/000/c/4q7ubt0zavdc50t4" class="btn btn-primary btn-shimmer so-pv">Quero garantir minha vaga</a>
+    <div class="script">Kit Chama Que Vem 2027</div>
+    <h2>Aula gravada + toda a papelaria do nosso ritual, na sua casa, para abrir 2027 com chave de ouro.</h2>
+    <a href="https://www.asaas.com/000/c/252dagh5m28nzmmq" class="btn btn-primary btn-shimmer">Quero meu kit · R$147</a>
   </section>
 
-  <!-- REALIZAÇÃO / PATROCÍNIO / APOIO -->
-  <section class="creditos">
-    <div class="creditos-bloco realizacao">
-      <p class="label">Realização</p>
-      <div class="marcas">
-        <img class="lg lg-soma" src="images/logo-soma.webp" alt="SOMA Yoga Shala">
-        <img class="lg lg-amartt" src="images/logo-amartt.webp" alt="Amartt">
-      </div>
-    </div>
-    <div class="creditos-bloco patrocinio">
-      <p class="label">Patrocínio</p>
-      <div class="marcas">
-        <img class="lg lg-eco" src="images/logo-ecositio.webp" alt="EcoSítio Arco-íris — Km 19,5 Mury–Lumiar, Nova Friburgo">
-      </div>
-    </div>
-    <div class="creditos-bloco apoio">
-      <p class="label">Apoio</p>
-      <div class="marcas">
-        <img class="lg lg-imana" src="images/logo-imana.webp" alt="Imana Branding">
-        <img class="lg lg-ccm" src="images/logo-ccm.png" alt="CCM">
-        <img class="lg lg-alya" src="images/logo-alya.png" alt="Alya">
-        <img class="lg lg-margaridda" src="images/logo-margaridda.png" alt="Margaridda Cosméticos">
-        <img class="lg lg-sushi" src="images/logo-sushi.png" alt="Sushi Conceito">
-      </div>
-    </div>
-  </section>
-
-  <footer>AMARTT · CHAMA QUE VEM PRESENCIAL · 12/12 · LUMIAR — NOVA FRIBURGO/RJ</footer>
+  <footer>AMARTT · KIT CHAMA QUE VEM 2027 · FRETE INCLUSO PARA TODO O BRASIL</footer>
 
   <div class="sticky-bar" id="stickyBar">
-    <div class="info">12/12 · 9h às 17h<span class="so-tela-larga"> · Lumiar</span><strong class="so-normal">3x R$119</strong><strong class="so-pv">Pré-venda 4x R$82,50</strong></div>
-    <a href="https://www.asaas.com/000/c/8fmk1caagjf6zmyo" class="btn so-normal">Garantir vaga</a>
-    <a href="https://www.asaas.com/000/c/4q7ubt0zavdc50t4" class="btn so-pv">Garantir vaga</a>
+    <div class="info">Kit 2027<span class="so-tela-larga"> · frete incluso</span><strong>R$147</strong></div>
+    <a href="https://www.asaas.com/000/c/252dagh5m28nzmmq" class="btn">Quero meu kit</a>
   </div>
 
 <script>
@@ -1835,27 +1798,6 @@
     }, {threshold:0});
     io.observe(hero);
   }
-})();
-</script>
-<script>
-(function(){
-  var fim = new Date('2026-11-16T03:00:00Z'); // 00h BRT
-  var el = document.getElementById('pv-countdown');
-  if (!el) return;
-  function pad(n){ return n < 10 ? '0'+n : ''+n; }
-  function tick(){
-    var diff = fim - Date.now();
-    if (diff <= 0){
-      document.documentElement.classList.remove('pv');
-      return;
-    }
-    var h = Math.floor(diff / 3600000);
-    var m = Math.floor((diff % 3600000) / 60000);
-    var s = Math.floor((diff % 60000) / 1000);
-    el.textContent = pad(h)+':'+pad(m)+':'+pad(s);
-    setTimeout(tick, 1000);
-  }
-  tick();
 })();
 </script>
 </body></html>
